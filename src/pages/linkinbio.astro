@@ -26,157 +26,157 @@ import OrgLogo from "@assets/images/OrgLogo.svg";
 
 	<div id="header-spacer" class="h-12.5 mb-10"/>
 
-	<div id="content" class="md:border-b md:border-l md:border-r border-white/10 md:border-t-5 border-t-spacegamedev-primary md:bg-background-primary/25 backdrop-blur-sm md:box-border m-auto w-fit">
+	<div id="content" class="bg-linear-180 from-[#b37327] to-[#543927] bg-blend-darken box-border rounded-2xl m-auto sm:w-fit p-1">
 
-		<div class="bg-[url(/images/20250427_180416.jpg)] bg-no-repeat bg-cover bg-center bg-blend-darken bg-black/50 p-5 md:p-0 md:flex">
+		<div class="bg-black/35 rounded-xl">
 
-			<Image
-					src={profilePicture}
-					alt="Me"
-					class="w-50 rounded-full m-auto md:m-20"
-					loading="eager"
-			/>
+			<div class="bg-[url(/images/image1-3.jpg)] bg-no-repeat bg-cover bg-center bg-blend-darken bg-black/50 p-5 rounded-t-2xl">
 
-			<br/>
-
-			<div class="h-fit m-auto md:pr-20">
-
-				<h2 class="text-4xl font-bold animate-rgb-cycle font-heading text-center md:text-left md:text-white md:animate-none"> SpaceGameDev </h2>
+				<Image
+						src={profilePicture}
+						alt="Me"
+						class="w-50 rounded-full ml-auto mr-auto mt-20 mb-20"
+						loading="eager"
+				/>
 
 				<br/>
 
-				<h3 class="text-white text-xl text-center md:text-left">Satisfactory Modder, AvGeek, and always willing to help!</h3>
+				<div class="h-fit m-auto md:pr-20 w-full sm:w-110">
+
+					<h2 class="text-4xl font-bold animate-rgb-cycle font-heading text-left"> SpaceGameDev </h2>
+
+					<br/>
+
+					<h3 class="text-white text-xl text-left">Generalist UE5 developer, Satisfactory modder, and aerospace geek.</h3>
+					<br/>
+					<h4 class="text-gray-200 text-left">"Commit your work to the LORD, and your plans will be established." - Proverbs 16:3 ESV</h4>
+
+				</div>
 
 			</div>
 
-		</div>
-
-		<br/>
-
-		<div class="w-85.5 m-auto">
-
 			<br/>
 
-			<div class="bg-background-primary rounded-2xl text-white p-5 border border-white/10">
+			<div class="w-85.5 m-auto">
 
-				<p class="text-white font-bold mb-5">Like what I do? Consider supporting me by buying me a coffee! No pressure of course.</p>
+				<br/>
 
-				<a href="https://www.buymeacoffee.com/spacegamedev" class="m-auto w-85.5">
-					<img
-							src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=spacegamedev&button_colour=FFDD00&font_colour=000001&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff"
-							alt="Buy Me A Coffee"
-							class="shadow-md duration-300 m-auto w-85.5 h-[74] hover:ring-4 box-border rounded-2xl ring-white/20"
+				<div class="bg-background-primary rounded-2xl text-white p-5 border border-white/10">
+
+					<p class="text-white font-bold mb-5">Like what I do? Consider supporting me by buying me a coffee! No pressure of course.</p>
+
+					<a href="https://www.buymeacoffee.com/spacegamedev" class="m-auto w-85.5">
+						<img
+								src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=spacegamedev&button_colour=FFDD00&font_colour=000001&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff"
+								alt="Buy Me A Coffee"
+								class="shadow-md duration-300 m-auto w-85.5 h-[74] hover:ring-4 box-border rounded-2xl ring-white/20"
+						/>
+					</a>
+				</div>
+
+				<br/>
+
+				<div class="">
+
+					<BioButton
+							title="Website"
+							link="/"
+							image={WebsiteLogo}
+							alt="My Website"
 					/>
-				</a>
+
+					<BioButton
+							title="Satisfactory Mods"
+							link="https://ficsit.app/user/5GqLMHyzA3myPG"
+							image={SMRLogo}
+							alt="SpaceGameDev on SMR"
+					/>
+
+					<BioButton
+							title="Modrinth"
+							link="https://modrinth.com/organization/spacegamedev-modding"
+							image={ModrinthLogo}
+							alt="SpaceGameDev Modding on Modrinth"
+					/>
+
+					<BioButton
+							title="BisectHosting"
+							link="/hosting"
+							image={BHLogo}
+							alt="BisectHosting"
+					/>
+
+					<BioButton
+							title="Discord"
+							link="https://discord.gg/tgNjem4bjU"
+							image={DiscordLogo}
+							alt="Discord"
+					/>
+
+					<BioButton
+							title="GitHub"
+							link="https://github.com/SpaceGameDev568"
+							image={GitHubLogo}
+							alt="SpaceGameDev568 on GitHub"
+					/>
+
+					<!--
+					<BioButton
+							title="GitLab"
+							link="https://gitlab.com/SpaceGameDev568"
+							image={GitLabLogo}
+							alt="SpaceGameDev568 on GitLab"
+					/>
+
+					-->
+
+					<BioButton
+							title="YouTube"
+							link="https://youtube.com/@spacegamedev"
+							image={YouTubeLogo}
+							alt="@spacegamedev on YouTube"
+					/>
+
+					<BioButton
+							title="LinkedIn"
+							link="https://www.linkedin.com/in/jesse-hodgson/"
+							image={LinkedInLogo}
+							alt="Jesse Hodgson on GitHub"
+					/>
+
+					<BioButton
+							title="X"
+							link="https://x.com/SpaceGameDev568"
+							image={XLogo}
+							alt="@SpaceGameDev568 on X"
+					/>
+
+					<BioButton
+							title="Instagram"
+							link="https://www.instagram.com/jessehodgsonaviation"
+							image={InstagramLogo}
+							alt="@jessehodgsonaviation on Instagram"
+					/>
+
+					<BioButton
+							title="Steam"
+							link="https://steamcommunity.com/id/spacegamedev/"
+							image={SteamLogo}
+							alt="SpaceGameDev on Steam"
+					/>
+
+					<BioButton
+							title="Twitch"
+							link="https://www.twitch.tv/spacegamedev568"
+							image={TwitchLogo}
+							alt="SpaceGameDev568 on Twitch"
+					/>
+				</div>
+
+				<br/>
 			</div>
-
-			<br/>
-
-			<div class="border border-white/10 bg-background-primary">
-
-				<BioButton
-						title="Website"
-						link="/"
-						image={WebsiteLogo}
-						alt="My Website"
-				/>
-
-				<BioButton
-						title="Satisfactory Mods"
-						link="https://ficsit.app/user/5GqLMHyzA3myPG"
-						image={SMRLogo}
-						alt="SpaceGameDev on SMR"
-				/>
-
-				<BioButton
-						title="Modrinth"
-						link="https://modrinth.com/organization/spacegamedev-modding"
-						image={ModrinthLogo}
-						alt="SpaceGameDev Modding on Modrinth"
-				/>
-
-				<BioButton
-						title="BisectHosting"
-						link="/hosting"
-						image={BHLogo}
-						alt="BisectHosting"
-				/>
-
-				<BioButton
-						title="Discord"
-						link="https://discord.gg/tgNjem4bjU"
-						image={DiscordLogo}
-						alt="Discord"
-				/>
-
-				<BioButton
-						title="GitHub"
-						link="https://github.com/SpaceGameDev568"
-						image={GitHubLogo}
-						alt="SpaceGameDev568 on GitHub"
-				/>
-
-				<!--
-				<BioButton
-						title="GitLab"
-						link="https://gitlab.com/SpaceGameDev568"
-						image={GitLabLogo}
-						alt="SpaceGameDev568 on GitLab"
-				/>
-
-				-->
-
-				<BioButton
-						title="YouTube"
-						link="https://youtube.com/@spacegamedev"
-						image={YouTubeLogo}
-						alt="@spacegamedev on YouTube"
-				/>
-
-				<BioButton
-						title="LinkedIn"
-						link="https://www.linkedin.com/in/jesse-hodgson/"
-						image={LinkedInLogo}
-						alt="Jesse Hodgson on GitHub"
-				/>
-
-				<BioButton
-						title="X"
-						link="https://x.com/SpaceGameDev568"
-						image={XLogo}
-						alt="@SpaceGameDev568 on X"
-				/>
-
-				<BioButton
-						title="Instagram"
-						link="https://www.instagram.com/jessehodgsonaviation"
-						image={InstagramLogo}
-						alt="@jessehodgsonaviation on Instagram"
-				/>
-
-				<BioButton
-						title="Steam"
-						link="https://steamcommunity.com/id/spacegamedev/"
-						image={SteamLogo}
-						alt="SpaceGameDev on Steam"
-				/>
-
-				<!--
-				<BioButton
-						title="Twitch"
-						link="https://www.twitch.tv/spacegamedev568"
-						image={TwitchLogo}
-						alt="SpaceGameDev568 on Twitch"
-				/>
-				-->
-
-			</div>
-
-			<br/>
 		</div>
-
 	</div>
-
 	<script>
 		import { animate } from "motion"
 
@@ -184,7 +184,4 @@ import OrgLogo from "@assets/images/OrgLogo.svg";
 			animate("#content", { y: [225, 0], opacity: [0, 100] }, { ease: "easeInOut", duration: 1} )
 		});
 	</script>
-
-	<br/>
-
 </Layout>
