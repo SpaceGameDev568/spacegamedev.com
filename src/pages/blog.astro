@@ -19,6 +19,12 @@ const allPosts = (await getCollection("blog")).sort((a:any, b:any) => {
 
 	<div id="header-spacer" class="h-12.5 mb-10"/>
 
+	<script>
+		window.location = "/404";
+	</script>
+
+	<!--
+
 	<h1 class="text-5xl font-bold m-auto w-fit text-white font-heading text-center"> Personal Blog </h1>
 
 	<br/>
@@ -31,5 +37,7 @@ const allPosts = (await getCollection("blog")).sort((a:any, b:any) => {
 		))
 		}
 	</ul>
+
+	-->
 
 </Layout>

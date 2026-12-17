@@ -28,6 +28,7 @@ const verses = [
 	"Whoever works his land will have plenty of bread, but he who follows worthless pursuits lacks sense. - Proverbs 12:11 ESV",
 	"Anxiety in a man’s heart weighs him down, but a good word makes him glad. - Proverbs 12:25 ESV",
 	"One who is righteous is a guide to his neighbor, but the way of the wicked leads them astray. - Proverbs 12:26 ESV",
+	"Commit your work to the LORD, and your plans will be established. - Proverbs 16:3 ESV",
 	"The heart of man plans his way, but the LORD establishes his steps. - Proverbs 16:9 ESV",
 	"Gray hair is a crown of glory; it is gained in a righteous life. - Proverbs 16:31 ESV",
 	"Whoever restrains his words has knowledge, and he who has a cool spirit is a man of understanding. - Proverbs 17:27 ESV",
@@ -144,4 +145,4 @@ onMount(() => {
 
 </script>
 
-<p class="text-2xl text-white font-serif md:w-100">{verse}</p>
+<p class="text-xl text-white font-serif">{verse}</p>
