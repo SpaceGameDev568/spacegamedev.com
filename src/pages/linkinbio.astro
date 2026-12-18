@@ -9,7 +9,6 @@ import BioButton from "@components/buttons/BioButton.astro";
 import BHLogo from "@assets/images/BisectHostingLogomark.svg"
 import DiscordLogo from "@assets/images/Icons/Discord.svg";
 import GitHubLogo from '@assets/images/Icons/GitHub2.svg';
-import GitLabLogo from '@assets/images/Icons/GitLab.svg';
 import YouTubeLogo from '@assets/images/Icons/YouTube.svg';
 import SteamLogo from '@assets/images/Icons/Steam2.svg';
 import InstagramLogo from '@assets/images/Icons/Instagram.png';
@@ -19,7 +18,6 @@ import ModrinthLogo from '@assets/images/Icons/Modrinth.svg';
 import WebsiteLogo from '@assets/images/OrgLogo.svg';
 import XLogo from '@assets/images/Icons/X2.svg';
 import LinkedInLogo from '@assets/images/Icons/LinkedIn.png';
-import OrgLogo from "@assets/images/OrgLogo.svg";
 import VerseOfTheDayWrapper from "@components/VerseOfTheDayWrapper.astro";
 ---
 
@@ -70,14 +68,14 @@ import VerseOfTheDayWrapper from "@components/VerseOfTheDayWrapper.astro";
 						<img
 								src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=spacegamedev&button_colour=FFDD00&font_colour=000001&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff"
 								alt="Buy Me A Coffee"
-								class="shadow-md duration-300 m-auto w-85.5 h-[74] hover:ring-4 box-border rounded-2xl ring-white/20"
+								class="shadow-md duration-300 m-auto w-85.5 h-fit hover:ring-4 box-border rounded-2xl ring-white/20"
 						/>
 					</a>
 				</div>
 
 				<br/>
 
-				<div class="">
+				<div>
 
 					<BioButton
 							title="Website"
@@ -120,16 +118,6 @@ import VerseOfTheDayWrapper from "@components/VerseOfTheDayWrapper.astro";
 							image={GitHubLogo}
 							alt="SpaceGameDev568 on GitHub"
 					/>
-
-					<!--
-					<BioButton
-							title="GitLab"
-							link="https://gitlab.com/SpaceGameDev568"
-							image={GitLabLogo}
-							alt="SpaceGameDev568 on GitLab"
-					/>
-
-					-->
 
 					<BioButton
 							title="YouTube"
