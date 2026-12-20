@@ -117,7 +117,7 @@ const verses = [
 	"“Show yourself in all respects to be a model of good works, and in your teaching show integrity, dignity, and sound speech that cannot be condemned, so that an opponent may be put to shame, having nothing evil to say about us.” - Titus 2:7-8 ESV",
 	"“As for a person who stirs up division, after warning him once and then twice, have nothing more to do with him, knowing that such a person is warped and sinful; he is self-condemned.” - Titus 3:10-11 ESV",
 	"“For the moment all discipline seems painful rather than pleasant, but later it yields the peaceful fruit of righteousness to those who have been trained by it.” - Hebrews 12:11 ESV",
-	"“Know this, my beloved brothers: let every person hbe quick to hear, slow to speak, slow to anger; for the anger of man does not produce the righteousness of God.” - James 19-20 ESV",
+	"“Know this, my beloved brothers: let every person be quick to hear, slow to speak, slow to anger; for the anger of man does not produce the righteousness of God.” - James 1:19-20 ESV",
 	"“But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.” - James 3:17 ESV",
 	"“So whoever knows the right thing to do and fails to do it, for him it is sin.” - James 4:18 ESV",
 	"“...for “All flesh is like grass and all its glory like the flower of grass. The grass withers, and the flower falls, but the word of the Lord remains forever.” And this word is the good news that was preached to you.” - 1 Peter 1:25 ESV",
@@ -126,7 +126,7 @@ const verses = [
 	"“For it is better to suffer for doing good, if that should be God’s will, than for doing evil.” - 1 Peter 3:17 ESV",
 	"“Beloved, do not be surprised at the fiery trial when it comes upon you to test you, as though something strange were happening to you. But rejoice insofar as you share Christ’s sufferings, that you may also rejoice and be glad when his glory is revealed.” - 1 Peter 4:12-23 ESV",
 	"“If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests upon you.” - 1 Peter 4:14 ESV",
-	"“Likewise, you who are younger, be subject to the elders. Clothe yourselves, all of you, with humility toward one another, for “God opposes the proud but gives grace to the humble.” - 1 Peter 5:5 ESV",
+	"“Likewise, you who are younger, be subject to the elders. Clothe yourselves, all of you, with humility toward one another, for “God opposes the proud but gives grace to the humble.”” - 1 Peter 5:5 ESV",
 	"“The Lord is not slow to fulfill his promise as some count slowness, but is patient toward you, not wishing that any should perish, but that all should reach repentance.” - 2 Peter 3:9 ESV",
 	"“Whoever says he is in the light and hates his brother is still in darkness.” - 1 John 2:9",
 	"“...He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away.” - Revelation 21:4 ESV"
