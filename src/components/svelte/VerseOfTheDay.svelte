@@ -57,7 +57,7 @@ const verses = [
 	"“For everything there is a season, and a time for every matter under heaven: ...” - Ecclesiastes 3:1 ESV",
 	"“Say not, “Why were the former days better than these?” For it is not from wisdom that you ask this.” - Ecclesiastes 7:10 ESV",
 	"“Do not take to heart all the things that people say, lest you hear your servant cursing you.” - Ecclesiastes 7:21",
-	"“For the Lord will not cast off forever, for, though he cause grief, yhe will have compassion according to the abundance of his steadfast love; for he does not afflict from his heart or grieve the children of men.” - Lamentations 3:30-33 ESV",
+	"“For the Lord will not cast off forever, for, though he cause grief, he will have compassion according to the abundance of his steadfast love; for he does not afflict from his heart or grieve the children of men.” - Lamentations 3:30-33 ESV",
 	"“Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather that he should turn from his way and live?” - Ezekiel 18:23 ESV",
 	"“...For I have no pleasure in the death of anyone, declares the Lord GOD; so turn, and live.” - Ezekiel 18:32 ESV",
 	"“Then Jesus said to him, “Be gone, Satan! For it is written, “‘You shall worship the Lord your God and him only shall you serve.’” - Matthew 4:10 ESV",
