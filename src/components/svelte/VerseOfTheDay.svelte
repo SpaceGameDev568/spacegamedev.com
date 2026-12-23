@@ -11,6 +11,7 @@ const verses = [
 	"“In the pride of his face the wicked does not seek him; all his thoughts are, “There is no God.” - Psalm 10:4 ESV",
 	"“The heavens declare the glory of God, and the sky above proclaims his handiwork.” - Psalm 19:1 ESV",
 	"“The LORD is my shepherd; I shall not want.” - Psalm 23:1 ESV",
+	"“The friendship of the LORD is for those who fear him, and he makes known to them his covenant.” - Psalm 25:14 ESV",
 	"“Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.” - Psalm 42:11 ESV",
 	"“He redeems my soul in safety from the battle that I wage, for many are arrayed against me.” - Psalm 55:18 ESV",
 	"“Put no trust in extortion; set no vain hopes on robbery; if riches increase, set not your heart on them.” - Psalm 62:10 ESV",
